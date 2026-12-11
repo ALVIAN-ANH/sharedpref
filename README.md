@@ -1,9 +1,9 @@
 # sharedpref
 Study
 
-Daftar kelompk
-Alvian Arsya N.H
-Davin Risanta Y.
+Daftar kelompok
+Alvian Arsya N.H\n
+Davin Risanta Y.\n
 M.Indra Fadiansyah
 Sri Fandi
 
